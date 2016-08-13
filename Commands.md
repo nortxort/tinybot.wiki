@@ -82,6 +82,10 @@ If you want to change the default command prefix to somthing else, then please l
 **!cam** - allows a user to broadcast if green room is enabled.
 
 #### Public commands.
+**!fs** (room name) - post a full screen link. if no room name is given, the current room name is used.
+
+**!wp** - shows who played the track.
+
 **!v** - shows version info.
 
 **!help** - makes the bot post a link to this page.
