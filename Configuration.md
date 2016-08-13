@@ -10,7 +10,7 @@ Tinybot comes with some basic configuration settings, these can be found on line
 
 **bot\_msg\_to\_console** - Shows all public bot messages in console and the chat log if chat_logging is enabled in pinylib. **NOTE**: *i am not sure if this will stay.*
 
-**auto\_message\_enabled** - If this is set to True, the bot will send a random message  from a list of messages every X minutte. This can be useful in a room with low activity. The basic idea was to have the bot send a message every now and again to keep it from dying/timing out.
+**auto\_message\_enabled** - If this is set to True, the bot will send a random message  from a list of messages every X minute. This can be useful in a room with low activity. The basic idea was to have the bot send a message every now and again to keep it from dying/timing out.
 
 **public\_cmds** - If set to True, then the public commands can be used by any user.
 
@@ -26,4 +26,4 @@ The location of the file is \files\roomname\
 
 **ban\_strings** - The name of the file that contains strings(words) that are auto banned/kicked. The location of the file is \files\roomname\
 
-**debug\_file\_name** - The name of tinybots debug log.
+**debug\_file\_name** - The name of tinybot's debug log.
