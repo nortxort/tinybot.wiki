@@ -37,7 +37,7 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!skip** - plays next tune in the playlist.
 
-**!del** - *disabled.*
+**!del** - delete track(s) by index.
 
 **!rpl** - replays the last played tune.
 
