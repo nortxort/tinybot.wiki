@@ -1,29 +1,42 @@
 ##Tinybot configuration
-Tinybot comes with some basic configuration settings, these can be found on line [13](https://github.com/nortxort/tinybot/blob/master/tinybot.py#L13) in tinybot.py. The default configuration should work in most cases, but you can change it to fit your needs.
+Since version 6.0.0 all settings now extends pinylib's default config file. The default configuration should work in most cases, but you can change it to fit your needs.
 
-**prefix** - The prefix for commands.
+**B\_ACCOUNT** - Tinychat account.
 
-**key** - This key is a unique bot controller key, the key should be at least 6 characters long. With this key a user can gain access to certain  commands that are only else available to moderators. Choose who you give this key to with care. For more info about what commands needs a key, see [this](https://github.com/nortxort/tinybot/wiki/Commands). **NOTE**: *If the bot is in the room, only a user using the room owner account or a super moderator can change this key.*
+**B\_PASSWORD** - Tinychat account password.
 
-**super\_key** - This key is a unique super moderator key, the key should be at least 8 characters long. With this key a user has unlimited access to all commands. This key should NOT be shared. For more info about what the super key gives access to, see [this](https://github.com/nortxort/tinybot/wiki/Commands). **NOTE**: *It is only possible to be a super moderator if the bot is using the room owner account.*
+**B\_PREFIX** - The prefix for commands.
 
+**B\_KEY** - This key is a unique bot controller key, the key should be at least 6 characters long. With this key a user can gain access to certain commands that are only else avaible to moderators. Choose who you give this key to with care. **NOTE**: *Only a user using the room owner account or a super moderator can change this key.*
 
-**bot\_msg\_to\_console** - Shows all public bot messages in console and the chat log if chat_logging is enabled in pinylib. **NOTE**: *i am not sure if this will stay.*
+**B\_SUPER\_KEY** - This key is a unique super moderator key, the key should be at least 8 characters long. With this key a user has unlimited access to all commands. This key should NOT be shared. **NOTE**: *It is only possible to be a super moderator if the bot is using the room owner account.*
 
-**auto\_message\_enabled** - If this is set to True, the bot will send a random message  from a list of messages every X minute. This can be useful in a room with low activity. The basic idea was to have the bot send a message every now and again to keep it from dying/timing out.
+**B\_PUBLIC\_CMD** - If set to True, then the public commands can be used by any user.
 
-**public\_cmds** - If set to True, then the public commands can be used by any user.
+**B\_GREET** - Greet user upon joining the room.
 
-**debug\_to\_file** - Setting this to True will log information from core files and sub modules in pinylib and tinybot. The name of the debug file can be set with *debug\_file\_name*. The location of this log will be in the root directory. It is not recommended to leave this set to True for a long period of time, as this file can get rather big.
+**B\_ALLOW\_NEWUSERS** - Allow/disallow newuser names. 
 
-**auto\_message\_interval** - The interval for sending auto messages if *auto\_message\_enabled* is True.
+**B\_ALLOW\_BROADCASTS** - Allow/disallow users to broadcast.
 
-**nick\_bans** - The name of the file that contains nicks that are auto banned/kicked.
-The location of the file is \files\roomname\
+**B\_ALLOW\_GUESTS** - Allow/disallow guests e.g users not signed in to tinychat.
 
-**account\_bans** - The name of the file that contains accounts that are auto banned/kicked.
-The location of the file is \files\roomname\
+**B\_ALLOW\_LURKERS** - Allow/disallow lurkers.
 
-**ban\_strings** - The name of the file that contains strings(words) that are auto banned/kicked. The location of the file is \files\roomname\
+**B\_ALLOW\_GUESTS\_NICKS** - Allow/disallow guest nicks e.g guest-xxx
 
-**debug\_file\_name** - The name of tinybot's debug log.
+**B\_FORGIVE\_AUTO\_BANS** - Forgive auto bans.
+
+**B\_NICK\_BANS\_FILE\_NAME** - The name of the file that contains nicks that are auto banned/kicked. The location of the file is \rooms\roomname\
+
+**B\_NICK\_BANS** - Do not change **NOTE:** *This was added to cut down on reads from file.*
+
+**B\_ACCOUNT\_BANS\_FILE\_NAME** - The name of the file that contains accounts that are auto banned/kicked. The location of the file is \rooms\roomname\
+
+**B\_ACCOUNT\_BANS** - Do not change **NOTE:** *This was added to cut down on reads from file.*
+
+**B\_STRING\_BANS\_FILE\_NAME** - The name of the file that contains strings(words) that are auto banned/kicked. The location of the file is \rooms\roomname\
+
+**B\_STRING\_BANS** - Do not change **NOTE:** *This was added to cut down on reads from file.*
+
+**B\_DEBUG\_FILE\_NAME** - The name of tinybots debug log.
