@@ -1,9 +1,15 @@
+pinylib/tinybot is now using user levels, to read more about how this works, please look [Here](https://gist.github.com/nortxort/8ac9ba03697cd47e10091bac3e65d776 "About user levels")
+
 **All commands are shown here with the default command prefix:** `!`
 
 If you want to change the default command prefix to somthing else, then please look [here](https://github.com/nortxort/tinybot/wiki/Configuration)
 
-#### Super mod commands.
-*super mod commands are ONLY available if the bot is using the room owner account.*
+#### L1 Commands.
+**!kill** - kills the bot.
+
+**!reboot** - reboots the bot.
+
+*These commands are ONLY available if the bot is using the room owner account.*
 
 **!mod** (account name) - make a tinychat account a room moderator.
 
@@ -17,12 +23,30 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!crb** - clear all room bans.
 
-#### Room owner commands.
-**!kill** - kills the bot.
+#### L2 Commands.
+**!mi** - shows media info.
 
-**!reboot** - reboots the bot.
+#### L3 Commands.
+**!op** (username) - make another user a bot controller.
 
-#### Moderator and bot controller commands.
+**!deop** (username) - remove bot control from a user.
+
+**!up** - cams the bot up.
+
+**!down** - cams the bot down.
+
+**!nocam** - allows/disallows broadcasting. Users will be closed if disallowed.
+
+**!noguest** - allow/disallow guests to join the room. User will be kicked if disallowed.
+
+**!lurkers** - allow/disallow lurkers to join the room. User will be kicked if disallowed.
+
+**!guestnick** - allow/disallow guest nicks to join. User will be kicked if disallowed.
+
+**!newusers** - allow/disallow newusers to join the room.
+
+**!pub** - allow/disallow public commands.
+
 **!rs** - shows the current room settings. (*bot must be using room owner account*)
 
 **!top** (number) - creates a playlist from the most played tunes on last.fm
@@ -31,13 +55,14 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!tag** (search term) - searches last.fm for tunes matching the search term and creates a playlist.
 
+#### L4 Commands.
 **!close** (username) - closes a users broadcast.
 
-**!clear** - clears the chatbox.
+**!clr** - clears the chatbox.
 
 **!skip** - plays next tune in the playlist.
 
-**!del** - delete track(s) by index.
+**!del** - delete track(s) or range of tracks from the playlist.
 
 **!rpl** - replays the last played tune.
 
@@ -50,6 +75,8 @@ If you want to change the default command prefix to somthing else, then please l
 **!cm** - closes the currently playing media.
 
 **!cpl** - clears the playlist for all items.
+
+**!spl** - shows the next 5 tracks in the playlist.
 
 **!nick** (nickname) - gives the bot a new nick name.
 
@@ -81,10 +108,10 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!cam** - allows a user to broadcast if green room is enabled.
 
-#### Public commands.
-**!fs** (room name) - post a full screen link. if no room name is given, the current room name is used.
+#### L5 Commands (if enabled).
+**!fs** (optional room name) - shows a link to full screen chat
 
-**!wp** - shows who played the track.
+**!wp** - show who is playing the current track.
 
 **!v** - shows version info.
 
@@ -123,13 +150,7 @@ If you want to change the default command prefix to somthing else, then please l
 **!8ball** (yes/no question) - magic eight ball answers to yes/no questions.
 
 ## PM commands.
-#### Super mod PM commands.
-*super mod PM commands are ONLY available if the bot is using the room owner account.*
-
-**!rp** (room password) - sets a room password for the room.
-
-**!bp** (broadcast password) - sets a broadcast password.
-#### Room owner PM commands.
+#### L1 PM Commands.
 **!key** (new key) - sets a new secret key or shows the current key. If no new key is provided, the current key is shown.
 
 **!clrbn** - clears the bad nicks file.
@@ -138,31 +159,13 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!clrba** - clears the bad accounts file.
 
+*These PM commands are ONLY available if the bot is using the room owner account.*
 
-#### Moderator and bot controller PM commands.
-**!op** (username) (key) - make another user a bot controller.
+**!rp** (room password) - sets a room password for the room.
 
-**!deop** (username) (key) - remove bot control from a user.
+**!bp** (broadcast password) - sets a broadcast password.
 
-**!up** (key) - cams the bot up.
-
-**!down** (key) - cams the bot down.
-
-**!nocam** (key) - allows/disallows broadcasting. Users will be closed if disallowed.
-
-**!noguest** (key) - allow/disallow guests to join the room. User will be kicked if disallowed.
-
-**!guestnick** (key) - allow/disallow guest nicks to join. User will be kicked if disallowed.
-
-**!newusers** (key) - allow/disallow newusers to join the room.
-
-**!pub** (key) - allow/disallow public commands.
-
-**!skip** - plays next tune in the playlist.
-
-#### Public PM commands.
-**!sudo** (super key) - make a user super mod. *only available if bot is using the room owner account.* 
-
-**!opme** (key) - makes a user a bot controller. A valid key is needed.
+#### L5 PM Commands.
+**!opme** (key) - makes a user a bot controller or super bot controller. A valid key is needed.
 
 **!pm** (username) (message) - works like a bridge between two users not signed in.
