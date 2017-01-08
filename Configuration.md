@@ -1,10 +1,6 @@
 ##Tinybot configuration
 Since version 6.0.0 all settings now extends pinylib's default config file. The default configuration should work in most cases, but you can change it to fit your needs.
 
-**B\_ACCOUNT** - Tinychat account.
-
-**B\_PASSWORD** - Tinychat account password.
-
 **B\_PREFIX** - The prefix for commands.
 
 **B\_KEY** - This key is a unique bot controller key, the key should be at least 6 characters long. With this key a user can gain access to certain commands that are only else avaible to moderators. Choose who you give this key to with care. **NOTE**: *Only a user using the room owner account or a super moderator can change this key.*
