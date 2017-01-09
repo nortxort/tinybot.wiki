@@ -45,6 +45,8 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!newusers** - allow/disallow newusers to join the room.
 
+**!greet** - enable/disable user greeting on entry.
+
 **!pub** - allow/disallow public commands.
 
 **!rs** - shows the current room settings. (*bot must be using room owner account*)
