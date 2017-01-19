@@ -57,9 +57,9 @@ If you want to change the default command prefix to somthing else, then please l
 
 **!tag** (search term) - searches last.fm for tunes matching the search term and creates a playlist.
 
-**!ypls** (search term) - searches youtube for playlist matching the search term.
+**!pls** (search term) - searches youtube for playlist matching the search term.
 
-**!pypl** (playlist index) - plays playlist from search.
+**!plp** (playlist index) - plays playlist from search.
 
 **!ssl** - shows what is in the search list currently.
 
