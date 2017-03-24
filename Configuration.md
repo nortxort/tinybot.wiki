@@ -1,4 +1,4 @@
-##Tinybot configuration
+## Tinybot configuration
 Since version 6.0.0 all settings now extends pinylib's default config file. The default configuration should work in most cases, but you can change it to fit your needs.
 
 **B\_PREFIX** - The prefix for commands.
